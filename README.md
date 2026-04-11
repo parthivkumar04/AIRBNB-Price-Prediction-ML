@@ -1,4 +1,6 @@
-📘 **Project Overview**
+A ML project to predict prices of AIRBNB 
+
+**Project Overview**
 
 This project predicts Airbnb listing prices using data from New York City, Paris, and Berlin.
 The model analyzes multiple features — including numeric, categorical, and text data — to learn pricing patterns and assist hosts in estimating competitive nightly rates.
